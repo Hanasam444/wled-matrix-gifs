@@ -1,0 +1,29 @@
+[
+ {
+  "file": "easter_hatch.gif",
+  "key": "hatch",
+  "title": "Egg hatching",
+  "desc": "An Easter egg in a nest wobbles, cracks and pops open: out comes a chick, which hops about.",
+  "frames": 96,
+  "ms": 80,
+  "bytes": 20854
+ },
+ {
+  "file": "easter_bunny.gif",
+  "key": "bunny",
+  "title": "Bunny hop",
+  "desc": "The Easter bunny hops across a spring meadow with blossom trees, leaving coloured eggs behind.",
+  "frames": 96,
+  "ms": 70,
+  "bytes": 57170
+ },
+ {
+  "file": "easter_hunt.gif",
+  "key": "hunt",
+  "title": "Egg hunt",
+  "desc": "Eggs peek out from behind bushes one by one, and go into the basket one by one.",
+  "frames": 96,
+  "ms": 80,
+  "bytes": 27186
+ }
+]

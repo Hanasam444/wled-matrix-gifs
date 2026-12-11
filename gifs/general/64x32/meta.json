@@ -1,0 +1,380 @@
+[
+ {
+  "file": "storm.gif",
+  "key": "storm",
+  "title": "Thunderstorm",
+  "desc": "Rain on the street, a lit house and lamp, ripples in the puddles and a lightning strike.",
+  "frames": 64,
+  "ms": 70,
+  "bytes": 42446
+ },
+ {
+  "file": "sunny.gif",
+  "key": "sunny",
+  "title": "Sunny day",
+  "desc": "A turning sun, drifting clouds, birds, a tree, nodding flowers and a butterfly.",
+  "frames": 96,
+  "ms": 70,
+  "bytes": 53323
+ },
+ {
+  "file": "aquarium.gif",
+  "key": "aquarium",
+  "title": "Aquarium",
+  "desc": "Fish swimming both ways, swaying seaweed, coral, a jellyfish and bubbles from a treasure chest.",
+  "frames": 96,
+  "ms": 60,
+  "bytes": 46179
+ },
+ {
+  "file": "campfire.gif",
+  "key": "campfire",
+  "title": "Campfire",
+  "desc": "A crackling campfire with rising sparks by a tent, under the stars and a crescent moon.",
+  "frames": 48,
+  "ms": 80,
+  "bytes": 40436
+ },
+ {
+  "file": "space.gif",
+  "key": "space",
+  "title": "Space",
+  "desc": "A rocket cruising past a ringed planet with an orbiting moon, through layered stars.",
+  "frames": 128,
+  "ms": 60,
+  "bytes": 71842
+ },
+ {
+  "file": "beach.gif",
+  "key": "beach",
+  "title": "Beach sunset",
+  "desc": "The sun sets into the sea with its reflection, waves wash the sand, a palm sways, a sailboat bobs and gulls fly over.",
+  "frames": 96,
+  "ms": 70,
+  "bytes": 54536
+ },
+ {
+  "file": "city.gif",
+  "key": "city",
+  "title": "City at night",
+  "desc": "A skyline with lit windows, a blinking mast, a train crossing the bridge and car lights on the road.",
+  "frames": 96,
+  "ms": 60,
+  "bytes": 32344
+ },
+ {
+  "file": "bush.gif",
+  "key": "bush",
+  "title": "Kookaburra",
+  "desc": "A kookaburra bobbing and laughing on a gum tree branch, a waterfall, and a rosella flying past.",
+  "frames": 64,
+  "ms": 80,
+  "bytes": 36222
+ },
+ {
+  "file": "deepsea.gif",
+  "key": "deepsea",
+  "title": "Deep sea",
+  "desc": "An anglerfish with its glowing lure, a whale in the dark, a glowing jellyfish, lanternfish and marine snow.",
+  "frames": 160,
+  "ms": 70,
+  "bytes": 76700
+ },
+ {
+  "file": "lake.gif",
+  "key": "lake",
+  "title": "Moonlit lake",
+  "desc": "Fishing off a jetty under the moon: the bobber bites, a fish jumps, reeds sway and fireflies glow.",
+  "frames": 64,
+  "ms": 80,
+  "bytes": 11919
+ },
+ {
+  "file": "train.gif",
+  "key": "train",
+  "title": "Steam train",
+  "desc": "A steam train puffs through layered hills, mountains and trees scrolling past at different speeds.",
+  "frames": 96,
+  "ms": 70,
+  "bytes": 53673
+ },
+ {
+  "file": "balloons.gif",
+  "key": "balloons",
+  "title": "Hot air balloons",
+  "desc": "Striped balloons drift and fire their burners over misty hills at sunrise.",
+  "frames": 96,
+  "ms": 80,
+  "bytes": 22984
+ },
+ {
+  "file": "hill.gif",
+  "key": "hill",
+  "title": "Green hill",
+  "desc": "A broad green hill under a cobalt sky paling to the horizon, puffy clouds drifting and their shadows crossing the grass.",
+  "frames": 128,
+  "ms": 70,
+  "bytes": 97723
+ },
+ {
+  "file": "outback.gif",
+  "key": "outback",
+  "title": "Outback sunset",
+  "desc": "Kangaroos hop across red earth as the sun sets behind a mesa, a windmill turning and galahs flying over.",
+  "frames": 96,
+  "ms": 80,
+  "bytes": 26727
+ },
+ {
+  "file": "reef.gif",
+  "key": "reef",
+  "title": "Great Barrier Reef",
+  "desc": "A turtle and a manta ray glide over bright coral, an anemone sways, yellow fish dart and sunlight ripples on the sand.",
+  "frames": 96,
+  "ms": 70,
+  "bytes": 45911
+ },
+ {
+  "file": "rainglass.gif",
+  "key": "rainglass",
+  "title": "Rain on the glass",
+  "desc": "Raindrops run down a window over the blurred lights of a city at night.",
+  "frames": 96,
+  "ms": 70,
+  "bytes": 80277
+ },
+ {
+  "file": "nightdrive.gif",
+  "key": "nightdrive",
+  "title": "Night drive",
+  "desc": "Driving at night: road lines and streetlights rush past, a car's tail lights ahead, a town glowing on the horizon.",
+  "frames": 48,
+  "ms": 60,
+  "bytes": 28955
+ },
+ {
+  "file": "lighthouse.gif",
+  "key": "lighthouse",
+  "title": "Lighthouse",
+  "desc": "A lighthouse on the cliff sweeps its beam over a dark sea, with a ship's lights on the horizon and spray below.",
+  "frames": 96,
+  "ms": 70,
+  "bytes": 53110
+ },
+ {
+  "file": "plane.gif",
+  "key": "plane",
+  "title": "Plane at night",
+  "desc": "A jet with blinking lights crosses a starry sky over moonlit clouds and the lights of a city.",
+  "frames": 96,
+  "ms": 60,
+  "bytes": 50876
+ },
+ {
+  "file": "snowday.gif",
+  "key": "snowday",
+  "title": "Snow day",
+  "desc": "Snow falls on a cabin and pines, chimney smoke drifts, and a kid sleds down the hill.",
+  "frames": 96,
+  "ms": 70,
+  "bytes": 23690
+ },
+ {
+  "file": "autumn.gif",
+  "key": "autumn",
+  "title": "Autumn",
+  "desc": "Orange and red leaves drift down from a big tree onto the grass, as geese fly over.",
+  "frames": 96,
+  "ms": 80,
+  "bytes": 31770
+ },
+ {
+  "file": "harbour.gif",
+  "key": "harbour",
+  "title": "Harbour at night",
+  "desc": "Boats bob at their moorings, town lights and pier lamps shimmer on the water, a far lighthouse blinks.",
+  "frames": 96,
+  "ms": 80,
+  "bytes": 40795
+ },
+ {
+  "file": "mistforest.gif",
+  "key": "mistforest",
+  "title": "Misty forest morning",
+  "desc": "Layers of pines fade into the morning fog, mist drifts between them, sun rays fan down and a deer stands still.",
+  "frames": 96,
+  "ms": 80,
+  "bytes": 61252
+ },
+ {
+  "file": "moonrise.gif",
+  "key": "moonrise",
+  "title": "Moonrise over the sea",
+  "desc": "A huge low moon over the sea, thin clouds sliding across it, its light path glittering, a yacht sailing through.",
+  "frames": 96,
+  "ms": 80,
+  "bytes": 105612
+ },
+ {
+  "file": "desertnight.gif",
+  "key": "desertnight",
+  "title": "Desert night",
+  "desc": "The Milky Way over the dunes: stars twinkle, a satellite crawls over, a shooting star, a camel train on the crest, sand blowing.",
+  "frames": 96,
+  "ms": 80,
+  "bytes": 54357
+ },
+ {
+  "file": "aurora.gif",
+  "key": "aurora",
+  "title": "Aurora",
+  "desc": "Green and violet aurora curtains ripple over snowy mountains, mirrored in a still lake.",
+  "frames": 96,
+  "ms": 80,
+  "bytes": 82129
+ },
+ {
+  "file": "fireflies.gif",
+  "key": "fireflies",
+  "title": "Fireflies at dusk",
+  "desc": "Fireflies drift and softly blink over a dusky meadow with an old oak and tall grass.",
+  "frames": 96,
+  "ms": 80,
+  "bytes": 74457
+ },
+ {
+  "file": "ninjaduel.gif",
+  "key": "ninjaduel",
+  "title": "Ninja duel",
+  "desc": "Two ninjas spar on a red bridge at sunset: punch and block, a high kick ducked, one leaps over as the other rolls under, then again the other way. Lanterns sway, cherry petals blow past.",
+  "frames": 96,
+  "ms": 70,
+  "bytes": 55493
+ },
+ {
+  "file": "bamboo.gif",
+  "key": "bamboo",
+  "title": "Bamboo forest",
+  "desc": "Bamboo stalks sway in layers of green, light shafts slant through and leaves drift down.",
+  "frames": 96,
+  "ms": 80,
+  "bytes": 44443
+ },
+ {
+  "file": "tulips.gif",
+  "key": "tulips",
+  "title": "Tulip fields",
+  "desc": "Bands of tulips run back to a turning windmill under a blue sky with drifting clouds.",
+  "frames": 96,
+  "ms": 80,
+  "bytes": 36337
+ },
+ {
+  "file": "icebergs.gif",
+  "key": "icebergs",
+  "title": "Icebergs and whales",
+  "desc": "Icebergs on a pale sea: a whale surfaces and blows, then a tail rises and slips under.",
+  "frames": 96,
+  "ms": 80,
+  "bytes": 49401
+ },
+ {
+  "file": "volcano.gif",
+  "key": "volcano",
+  "title": "Volcano at night",
+  "desc": "A volcano glows in the dark: lava pulses down its sides, embers rise, a lit plume of smoke drifts away.",
+  "frames": 96,
+  "ms": 80,
+  "bytes": 55898
+ },
+ {
+  "file": "lavender.gif",
+  "key": "lavender",
+  "title": "Lavender field",
+  "desc": "Rows of lavender run to a farmhouse at golden hour; bees drift and birds fly over.",
+  "frames": 96,
+  "ms": 80,
+  "bytes": 28326
+ },
+ {
+  "file": "rainforest.gif",
+  "key": "rainforest",
+  "title": "Rainforest canopy",
+  "desc": "Layers of green with mist and swaying vines; a parrot bobs on a branch while another flies through.",
+  "frames": 96,
+  "ms": 80,
+  "bytes": 50812
+ },
+ {
+  "file": "lilypond.gif",
+  "key": "lilypond",
+  "title": "Lily pond",
+  "desc": "Looking down on a lily pond: koi glide under the pads, a frog blinks, dragonflies hover and dart, ripples spread.",
+  "frames": 96,
+  "ms": 80,
+  "bytes": 28047
+ },
+ {
+  "file": "savanna.gif",
+  "key": "savanna",
+  "title": "Savanna sunset",
+  "desc": "A giraffe and two elephants walk past an acacia, dark against a huge setting sun; birds fly home.",
+  "frames": 96,
+  "ms": 80,
+  "bytes": 23489
+ },
+ {
+  "file": "blossom.gif",
+  "key": "blossom",
+  "title": "Cherry blossom path",
+  "desc": "A path runs between cherry trees in bloom at dusk, lanterns glowing along it, petals drifting down.",
+  "frames": 96,
+  "ms": 80,
+  "bytes": 52388
+ },
+ {
+  "file": "sunflowers.gif",
+  "key": "sunflowers",
+  "title": "Sunflower field",
+  "desc": "Big sunflowers nod in the breeze in front of a field of yellow under a blue sky; bees and clouds drift.",
+  "frames": 96,
+  "ms": 80,
+  "bytes": 26389
+ },
+ {
+  "file": "meteors.gif",
+  "key": "meteors",
+  "title": "Meteor shower",
+  "desc": "Shooting stars streak across a starry sky over a hilltop tent glowing from inside, someone sitting out to watch.",
+  "frames": 96,
+  "ms": 70,
+  "bytes": 33601
+ },
+ {
+  "file": "foghills.gif",
+  "key": "foghills",
+  "title": "Fog over the hills",
+  "desc": "Morning fog rolls through the valleys between hills, trees and a farmhouse poking out; birds fly over.",
+  "frames": 96,
+  "ms": 80,
+  "bytes": 34348
+ },
+ {
+  "file": "cloudrise.gif",
+  "key": "cloudrise",
+  "title": "Sunrise over the clouds",
+  "desc": "The sun at the edge of a sea of clouds seen from a mountain: rays fan up, the cloud tops glow and roll.",
+  "frames": 96,
+  "ms": 80,
+  "bytes": 67151
+ },
+ {
+  "file": "dogrun.gif",
+  "key": "dogrun",
+  "title": "Dog running",
+  "desc": "A red dog gallops across a park at golden hour, ears bouncing, thick tail out behind, tongue out.",
+  "frames": 61,
+  "ms": 50,
+  "bytes": 32108
+ }
+]

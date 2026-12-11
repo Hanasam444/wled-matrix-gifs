@@ -1,0 +1,29 @@
+[
+ {
+  "file": "closeup_bigfish.gif",
+  "key": "bigfish",
+  "title": "Big fish at the glass",
+  "desc": "A big parrotfish hovers close to the glass: scales catching the light, fins rippling, gills and mouth working, eye looking about.",
+  "frames": 96,
+  "ms": 80,
+  "bytes": 97818
+ },
+ {
+  "file": "closeup_koi.gif",
+  "key": "koi",
+  "title": "Koi pond",
+  "desc": "Two koi glide under the lily pads seen from above, bodies flexing, their shadows on the pebbles and light rippling over the bottom.",
+  "frames": 160,
+  "ms": 80,
+  "bytes": 73126
+ },
+ {
+  "file": "closeup_jelly.gif",
+  "key": "jelly",
+  "title": "Jellyfish",
+  "desc": "A big moon jellyfish pulses and surges, its tentacles and frilly arms streaming across the panel through drifting marine snow.",
+  "frames": 96,
+  "ms": 80,
+  "bytes": 101893
+ }
+]

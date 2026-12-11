@@ -1,0 +1,20 @@
+[
+ {
+  "file": "nye_fireworks.gif",
+  "key": "fireworks",
+  "title": "Fireworks over the city",
+  "desc": "Fireworks of every kind burst over a city skyline and reflect in the river.",
+  "frames": 96,
+  "ms": 60,
+  "bytes": 55799
+ },
+ {
+  "file": "nye_toast.gif",
+  "key": "toast",
+  "title": "Champagne toast",
+  "desc": "Two champagne flutes clink with a sparkle and a splash, bubbles rising, streamers falling.",
+  "frames": 64,
+  "ms": 70,
+  "bytes": 40797
+ }
+]

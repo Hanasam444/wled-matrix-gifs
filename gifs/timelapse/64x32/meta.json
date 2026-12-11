@@ -1,0 +1,20 @@
+[
+ {
+  "file": "timelapse_daynight.gif",
+  "key": "daynight",
+  "title": "A day and a night",
+  "desc": "One countryside view from midnight to midnight: the sun and moon cross, the sky and land change light, kitchen lights before dawn, birds, chimney smoke, cars, bats, bedtime and fireflies.",
+  "frames": 240,
+  "ms": 80,
+  "bytes": 97466
+ },
+ {
+  "file": "timelapse_tree.gif",
+  "key": "tree",
+  "title": "Tree timelapse",
+  "desc": "A seed sprouts and grows into a tree that leafs, blossoms and fruits; an apple drops and rolls away, the view follows it, and it settles into the soil as the next seed.",
+  "frames": 240,
+  "ms": 80,
+  "bytes": 70350
+ }
+]

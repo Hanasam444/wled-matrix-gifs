@@ -1,0 +1,74 @@
+[
+ {
+  "file": "halloween_pumpkin.gif",
+  "key": "pumpkin",
+  "title": "Pumpkin patch",
+  "desc": "A big jack-o'-lantern flickers in a pumpkin patch under the moon, as bats flap by.",
+  "frames": 48,
+  "ms": 80,
+  "bytes": 20887
+ },
+ {
+  "file": "halloween_haunted.gif",
+  "key": "haunted",
+  "title": "Haunted house",
+  "desc": "A crooked house on the hill with flickering windows, a ghost drifting round it, bats and a lightning strike.",
+  "frames": 96,
+  "ms": 80,
+  "bytes": 32493
+ },
+ {
+  "file": "halloween_graveyard.gif",
+  "key": "graveyard",
+  "title": "Graveyard ghost",
+  "desc": "A ghost rises from its grave in the drifting mist, looks about, and sinks back down.",
+  "frames": 96,
+  "ms": 80,
+  "bytes": 57038
+ },
+ {
+  "file": "halloween_witch.gif",
+  "key": "witch",
+  "title": "Witch across the moon",
+  "desc": "A witch on her broomstick flies across a huge moon while a black cat watches from the fence.",
+  "frames": 96,
+  "ms": 70,
+  "bytes": 30812
+ },
+ {
+  "file": "halloween_dance.gif",
+  "key": "dance",
+  "title": "Skeleton dance",
+  "desc": "Three skeletons dance a jangly jig on a graveyard hill by lantern light, as bats flap by.",
+  "frames": 64,
+  "ms": 70,
+  "bytes": 44667
+ },
+ {
+  "file": "halloween_shuffle.gif",
+  "key": "shuffle",
+  "title": "Zombie shuffle",
+  "desc": "Zombies shuffle across a foggy field under a green moon, arms out, one dragging a leg.",
+  "frames": 160,
+  "ms": 80,
+  "bytes": 73365
+ },
+ {
+  "file": "halloween_row.gif",
+  "key": "row",
+  "title": "Skeleton rowing",
+  "desc": "A skeleton rows a little boat across a misty moonlit lake, its bow lantern glowing on the water.",
+  "frames": 192,
+  "ms": 80,
+  "bytes": 112644
+ },
+ {
+  "file": "halloween_eyes.gif",
+  "key": "eyes",
+  "title": "Eyes in the dark",
+  "desc": "Big glowing eyes open in the dark wood, look about, narrow and blink, while smaller eyes peer from the trees.",
+  "frames": 112,
+  "ms": 80,
+  "bytes": 22126
+ }
+]

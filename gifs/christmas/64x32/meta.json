@@ -1,0 +1,227 @@
+[
+ {
+  "file": "xmas_tree.gif",
+  "key": "tree",
+  "title": "Christmas tree",
+  "desc": "Twinkling lights, a pulsing star, presents and falling snow, with MERRY CHRISTMAS.",
+  "frames": 48,
+  "ms": 80,
+  "bytes": 12661
+ },
+ {
+  "file": "xmas_sleigh.gif",
+  "key": "sleigh",
+  "title": "Santa's sleigh",
+  "desc": "Three reindeer pull the sleigh across a starry sky over snowy rooftops, leaving a sparkle trail.",
+  "frames": 96,
+  "ms": 60,
+  "bytes": 25605
+ },
+ {
+  "file": "xmas_wreath.gif",
+  "key": "wreath",
+  "title": "Wreath and candles",
+  "desc": "A wreath with berries, twinkling lights and a red bow, between two flickering candles.",
+  "frames": 48,
+  "ms": 80,
+  "bytes": 8123
+ },
+ {
+  "file": "xmas_snowman.gif",
+  "key": "snowman",
+  "title": "Snowman",
+  "desc": "A waving snowman in the snow beside a little pine wood, with LET IT SNOW.",
+  "frames": 48,
+  "ms": 80,
+  "bytes": 13226
+ },
+ {
+  "file": "xmas_fireplace.gif",
+  "key": "fireplace",
+  "title": "Fireplace",
+  "desc": "A crackling fire, stockings on the mantel and a garland of lights.",
+  "frames": 48,
+  "ms": 80,
+  "bytes": 38728
+ },
+ {
+  "file": "xmas_village.gif",
+  "key": "village",
+  "title": "Snowy village",
+  "desc": "Lit windows, smoking chimneys and a little tree, under falling snow.",
+  "frames": 48,
+  "ms": 80,
+  "bytes": 12324
+ },
+ {
+  "file": "xmas_presents.gif",
+  "key": "presents",
+  "title": "Bouncing presents",
+  "desc": "Five wrapped presents hop in turn under HAPPY HOLIDAYS.",
+  "frames": 48,
+  "ms": 70,
+  "bytes": 12801
+ },
+ {
+  "file": "xmas_gingerbread.gif",
+  "key": "gingerbread",
+  "title": "Gingerbread dance",
+  "desc": "Four gingerbread people dancing in a shower of sprinkles.",
+  "frames": 32,
+  "ms": 90,
+  "bytes": 7715
+ },
+ {
+  "file": "xmas_reindeer.gif",
+  "key": "reindeer",
+  "title": "Oh deer",
+  "desc": "A reindeer face that blinks, with a glowing red nose.",
+  "frames": 48,
+  "ms": 80,
+  "bytes": 10860
+ },
+ {
+  "file": "xmas_aurora.gif",
+  "key": "aurora",
+  "title": "Northern lights",
+  "desc": "Aurora ribbons ripple over a snowy pine forest.",
+  "frames": 64,
+  "ms": 70,
+  "bytes": 101874
+ },
+ {
+  "file": "xmas_lounge.gif",
+  "key": "lounge",
+  "title": "Cosy lounge",
+  "desc": "Fire and stockings, the decorated tree with presents, and snow falling past the window.",
+  "frames": 48,
+  "ms": 80,
+  "bytes": 15169
+ },
+ {
+  "file": "xmas_flyover.gif",
+  "key": "flyover",
+  "title": "Sleigh over the village",
+  "desc": "Santa's sleigh crosses a moonlit sky with faint northern lights, over a village on the hills.",
+  "frames": 96,
+  "ms": 60,
+  "bytes": 115542
+ },
+ {
+  "file": "xmas_door.gif",
+  "key": "door",
+  "title": "Front door",
+  "desc": "A wreath on the front door, glowing lanterns, fairy lights and lit windows, in the snow.",
+  "frames": 48,
+  "ms": 80,
+  "bytes": 32612
+ },
+ {
+  "file": "xmas_dusk.gif",
+  "key": "dusk",
+  "title": "Snowman at dusk",
+  "desc": "The waving snowman under a sunset sky, by a lamp post with snow falling through its light.",
+  "frames": 48,
+  "ms": 80,
+  "bytes": 16632
+ },
+ {
+  "file": "xmas_view.gif",
+  "key": "view",
+  "title": "Window view",
+  "desc": "Candles and cocoa on the sill; outside, snow, the moon and the sleigh flying past it.",
+  "frames": 96,
+  "ms": 60,
+  "bytes": 54661
+ },
+ {
+  "file": "xmas_aussie.gif",
+  "key": "aussie",
+  "title": "Aussie Christmas",
+  "desc": "Santa surfs a wave past a palm tree in fairy lights, a sandcastle in a Santa hat, a cool box and an umbrella.",
+  "frames": 96,
+  "ms": 70,
+  "bytes": 52686
+ },
+ {
+  "file": "xmas_chimney.gif",
+  "key": "chimney",
+  "title": "Down the chimney",
+  "desc": "Santa walks across a snowy roof, dives into the chimney, his boots wiggle, then a puff of soot.",
+  "frames": 80,
+  "ms": 80,
+  "bytes": 33634
+ },
+ {
+  "file": "xmas_globe.gif",
+  "key": "globe",
+  "title": "Snow globe",
+  "desc": "A snow globe shakes, its snow swirls round a tiny house and tree, then settles.",
+  "frames": 96,
+  "ms": 70,
+  "bytes": 23032
+ },
+ {
+  "file": "xmas_cracker.gif",
+  "key": "cracker",
+  "title": "Christmas cracker",
+  "desc": "Two hands pull a cracker until it bangs, with confetti and a paper crown.",
+  "frames": 64,
+  "ms": 70,
+  "bytes": 32053
+ },
+ {
+  "file": "xmas_lightsup.gif",
+  "key": "lightsup",
+  "title": "Lights on",
+  "desc": "A house at dusk lights up one strand at a time, twinkles, then switches off.",
+  "frames": 96,
+  "ms": 80,
+  "bytes": 68552
+ },
+ {
+  "file": "xmas_workshop.gif",
+  "key": "workshop",
+  "title": "Elf workshop",
+  "desc": "Toys ride a conveyor through a wrapping machine and come out as presents, cheered into the sack by an elf.",
+  "frames": 64,
+  "ms": 70,
+  "bytes": 23681
+ },
+ {
+  "file": "xmas_xmastrain.gif",
+  "key": "xmastrain",
+  "title": "Christmas train",
+  "desc": "A red engine pulls lit carriages and a decorated tree through snowy hills and falling snow.",
+  "frames": 96,
+  "ms": 70,
+  "bytes": 82273
+ },
+ {
+  "file": "xmas_fog.gif",
+  "key": "fog",
+  "title": "Reindeer in the fog",
+  "desc": "The sleigh flies through drifting fog, a glowing red nose leading the way.",
+  "frames": 64,
+  "ms": 80,
+  "bytes": 76998
+ },
+ {
+  "file": "xmas_pudding.gif",
+  "key": "pudding",
+  "title": "Christmas pudding",
+  "desc": "Brandy is poured over the pudding and blue flames dance over it, by candlelight.",
+  "frames": 64,
+  "ms": 80,
+  "bytes": 26557
+ },
+ {
+  "file": "xmas_takeoff.gif",
+  "key": "takeoff",
+  "title": "Take-off",
+  "desc": "A close-up of Santa's sleigh: the reindeer gallop across the snow in harness, bells jingling, then lift off one by one and climb past the moon.",
+  "frames": 168,
+  "ms": 60,
+  "bytes": 92975
+ }
+]
